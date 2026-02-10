@@ -1,0 +1,20 @@
+LOGO SETUP INSTRUCTIONS
+=======================
+
+Your ZOOMLION logo should be saved as:
+
+📁 images/logo.png
+
+The logo file should be:
+- Format: PNG (with transparent background preferred, or with lime green background)
+- Recommended size: 150-200px width
+- The logo shows "ZOOMLION" text on a vibrant lime green background
+
+The logo will appear in the top-right corner of all pages.
+
+If your logo file has a different name or format, you can:
+1. Rename it to "logo.png" and place it in the images/ folder
+2. Or update the HTML files to reference your logo filename
+
+The logo styling has been optimized to work well on the kelly green background theme.
+

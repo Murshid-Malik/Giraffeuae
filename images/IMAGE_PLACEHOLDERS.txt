@@ -1,0 +1,35 @@
+IMAGE PLACEHOLDERS - READ ME
+============================
+
+Please place the following images in this directory:
+
+1. logo.png
+   - Company logo for ZOOMLION
+   - Recommended size: 120x120px or larger
+   - Format: PNG with transparent background preferred
+   - Location: Top-right corner of all pages
+
+2. slide1.jpg
+   - First slideshow image (QAY200 Mobile Crane)
+   - Recommended size: 1920x600px or larger
+   - Format: JPG
+   - Should be a professional ZOOMLION crane image
+   - Landscape orientation
+
+3. slide2.jpg
+   - Second slideshow image (ZTC1500E843 Truck Crane)
+   - Recommended size: 1920x600px or larger
+   - Format: JPG
+   - Should be a professional ZOOMLION crane image
+   - Landscape orientation
+
+4. slide3.jpg
+   - Third slideshow image (Tower Crane)
+   - Recommended size: 1920x600px or larger
+   - Format: JPG
+   - Should be a professional ZOOMLION tower crane image
+   - Landscape orientation
+
+NOTE: If images are not provided, the website will display placeholder areas
+with green backgrounds. The slideshow will still function properly with 3 slides.
+

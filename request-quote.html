@@ -1,0 +1,388 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta http-equiv="Cache-Control" content="no-cache, no-store, must-revalidate, max-age=0">
+    <meta http-equiv="Pragma" content="no-cache">
+    <meta http-equiv="Expires" content="0">
+    <meta http-equiv="Last-Modified" content="0">
+    <title>Request a Quote - Giraffe Equipment Rental</title>
+    <link rel="icon" type="image/png" href="icon.png?v=3.0">
+    <link rel="stylesheet" href="styles.css?v=3.0">
+</head>
+
+<body>
+    <!-- Top Taskbar (PC View Only) -->
+    <div class="top-taskbar">
+        <a href="tel:+971547082719" class="taskbar-contact">
+            <svg class="taskbar-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                <path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z"></path>
+            </svg>
+            <span>+971 54 708 2719</span>
+        </a>
+        <a href="mailto:Felix@giraffeuae.com" class="taskbar-contact">
+            <svg class="taskbar-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                <path d="M4 4h16c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2 2-2z"></path>
+                <polyline points="22,6 12,13 2,6"></polyline>
+            </svg>
+            <span>Felix@giraffeuae.com</span>
+        </a>
+        <a href="https://www.google.com/maps/search/?api=1&query=S22%2C+Y23%2C+International+City%2C+Dubai%2C+UAE" target="_blank" rel="noopener" class="taskbar-contact">
+            <svg class="taskbar-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                <path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z"></path>
+                <circle cx="12" cy="10" r="3"></circle>
+            </svg>
+            <span>S22, Y23, International City, Dubai, UAE</span>
+        </a>
+        <a href="request-quote.html" class="taskbar-quote-btn" aria-label="Request a Quote">
+            <svg class="taskbar-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                <path d="M9 11l3 3L22 4"></path>
+                <path d="M21 12v7a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2h11"></path>
+            </svg>
+            <span>Request a Quote</span>
+        </a>
+    </div>
+    
+    <!-- Navigation Header -->
+    <header class="header">
+        <nav class="navbar">
+            <div class="nav-container">
+                <!-- Logo in top-left corner -->
+                <div class="top-logo">
+                    <a href="index.html" class="logo-link" aria-label="Giraffe Home">
+                        <img src="images/logo.svg" alt="Giraffe Machines Logo" id="company-logo">
+                    </a>
+                </div>
+                <ul class="nav-menu">
+                    <li><a href="index.html">Home</a></li>
+                    <li><a href="about.html">About</a></li>
+                    <li class="nav-dropdown">
+                        <a href="equipment.html">Equipment</a>
+                        <div class="dropdown-mega">
+                            <div class="dropdown-container">
+                                <a class="dropdown-category-card" href="telescopic.html">
+                                    <div class="dropdown-category-image">
+                                        <img src="images/machines/page7_img1_1701x2292.jpeg" alt="Telescopic Boom Lift" loading="lazy">
+                                    </div>
+                                    <h3>Telescopic Boom Lifts</h3>
+                                </a>
+                                <a class="dropdown-category-card" href="articulating.html">
+                                    <div class="dropdown-category-image">
+                                        <img src="images/machines/page12_img1_1459x1563.jpeg" alt="Articulating Boom Lift" loading="lazy">
+                                    </div>
+                                    <h3>Articulating Boom Lifts</h3>
+                                </a>
+                                <a class="dropdown-category-card" href="scissor.html">
+                                    <div class="dropdown-category-image">
+                                        <img src="images/machines/page3_img1_1983x2549.jpeg" alt="Scissor Lift" loading="lazy">
+                                    </div>
+                                    <h3>Scissor Lifts</h3>
+                                </a>
+                            </div>
+                        </div>
+                    </li>
+                    <li><a href="contact.html">Contact</a></li>
+                </ul>
+                <button class="menu-btn" aria-label="Toggle menu" aria-expanded="false">
+                    <span></span>
+                    <span></span>
+                    <span></span>
+                </button>
+            </div>
+        </nav>
+    </header>
+
+    <!-- Main Content -->
+    <main>
+        <!-- Page Header -->
+        <section class="quote-page-header">
+            <div class="container">
+                <h1>REQUEST A QUOTE</h1>
+                <nav class="breadcrumb">
+                    <a href="index.html">Home</a>
+                    <span class="breadcrumb-separator">→</span>
+                    <span class="breadcrumb-current">Request a Quote</span>
+                </nav>
+            </div>
+        </section>
+
+        <!-- Quote Request Section -->
+        <section class="quote-request-section">
+            <div class="container">
+                <h2 class="quote-section-title">REQUEST A QUOTE</h2>
+                <div class="quote-request-grid">
+                    <!-- Quote Form -->
+                    <div class="quote-form-container">
+                        <!-- 
+                            SETUP INSTRUCTIONS FOR EMAIL SENDING:
+                            
+                            Option 1: Web3Forms (Recommended - Free, No Signup Required)
+                            1. Go to https://web3forms.com/
+                            2. Enter your email: murumalik@gmail.com
+                            3. Click "Get Your Access Key"
+                            4. Copy the access key
+                            5. Replace "YOUR_WEB3FORMS_ACCESS_KEY" below with your actual key
+                            
+                            Option 2: Formspree (Alternative)
+                            1. Go to https://formspree.io/ and sign up (free)
+                            2. Create a new form
+                            3. Get your form endpoint (e.g., https://formspree.io/f/xxxxx)
+                            4. Change form action to your Formspree endpoint
+                            5. Remove Web3Forms hidden inputs
+                        -->
+                        <form class="quote-request-form" id="quoteRequestForm" action="https://api.web3forms.com/submit" method="POST">
+                            <input type="hidden" name="access_key" value="YOUR_WEB3FORMS_ACCESS_KEY">
+                            <input type="hidden" name="subject" value="New Quote Request">
+                            <input type="hidden" name="to" value="murumalik@gmail.com">
+                            <input type="hidden" name="from_name" value="Giraffe Quote Form">
+                            <div class="quote-form-row">
+                                <div class="form-group">
+                                    <label for="firstName">First Name *</label>
+                                    <input type="text" id="firstName" name="firstName" placeholder="Enter your first name" required>
+                                </div>
+                                <div class="form-group">
+                                    <label for="lastName">Last Name *</label>
+                                    <input type="text" id="lastName" name="lastName" placeholder="Enter your last name" required>
+                                </div>
+                            </div>
+                            <div class="quote-form-row">
+                                <div class="form-group">
+                                    <label for="quoteEmail">Email *</label>
+                                    <input type="email" id="quoteEmail" name="email" placeholder="your.email@example.com" required>
+                                </div>
+                                <div class="form-group">
+                                    <label for="quotePhone">Phone Number *</label>
+                                    <input type="tel" id="quotePhone" name="phone" placeholder="+971 XX XXX XXXX" required>
+                                </div>
+                            </div>
+                            <div class="quote-form-row">
+                                <div class="form-group">
+                                    <label for="companyName">Company Name</label>
+                                    <input type="text" id="companyName" name="companyName" placeholder="Your company name">
+                                </div>
+                                <div class="form-group">
+                                    <label for="website">Website</label>
+                                    <input type="url" id="website" name="website" placeholder="https://www.yourwebsite.com">
+                                </div>
+                            </div>
+                            <div class="form-group">
+                                <label for="equipmentType">Equipment Type *</label>
+                                <select id="equipmentType" name="equipmentType" required>
+                                    <option value="">Select Equipment</option>
+                                    <optgroup label="Telescopic Boom Lifts">
+                                        <option value="ZT58J - Telescopic Boom Lift (58m)">ZT58J - Telescopic Boom Lift (58m)</option>
+                                        <option value="ZT40J - Telescopic Boom Lift (40m)">ZT40J - Telescopic Boom Lift (40m)</option>
+                                        <option value="ZT34J - Telescopic Boom Lift (36m)">ZT34J - Telescopic Boom Lift (36m)</option>
+                                        <option value="ZT30J - Telescopic Boom Lift (32.5m)">ZT30J - Telescopic Boom Lift (32.5m)</option>
+                                        <option value="ZT26J - Telescopic Boom Lift (28.2m)">ZT26J - Telescopic Boom Lift (28.2m)</option>
+                                        <option value="ZT20J - Telescopic Boom Lift (20m)">ZT20J - Telescopic Boom Lift (20m)</option>
+                                        <option value="ZT16J - Telescopic Boom Lift (16m)">ZT16J - Telescopic Boom Lift (16m)</option>
+                                    </optgroup>
+                                    <optgroup label="Articulating Boom Lifts">
+                                        <option value="ZT20J - Articulating Boom Lift (22.75m)">ZT20J - Articulating Boom Lift (22.75m)</option>
+                                        <option value="ZT18J - Articulating Boom Lift (18m)">ZT18J - Articulating Boom Lift (18m)</option>
+                                        <option value="ZT16J - Articulating Boom Lift (16m)">ZT16J - Articulating Boom Lift (16m)</option>
+                                        <option value="ZT14J - Articulating Boom Lift (14m)">ZT14J - Articulating Boom Lift (14m)</option>
+                                        <option value="ZT12J - Articulating Boom Lift (12m)">ZT12J - Articulating Boom Lift (12m)</option>
+                                    </optgroup>
+                                    <optgroup label="Scissor Lifts">
+                                        <option value="ZS1012HD - Scissor Lift (11.8m)">ZS1012HD - Scissor Lift (11.8m)</option>
+                                        <option value="ZS0810HD - Scissor Lift (10m)">ZS0810HD - Scissor Lift (10m)</option>
+                                        <option value="ZS0608HD - Scissor Lift (8m)">ZS0608HD - Scissor Lift (8m)</option>
+                                        <option value="ZS0406HD - Scissor Lift (6m)">ZS0406HD - Scissor Lift (6m)</option>
+                                    </optgroup>
+                                    <option value="Other">Other / Not Sure</option>
+                                </select>
+                            </div>
+                            <div class="quote-form-row">
+                                <div class="form-group">
+                                    <label for="fromLocation">From Location (For Transport Service)</label>
+                                    <input type="text" id="fromLocation" name="fromLocation" placeholder="Enter pickup location">
+                                </div>
+                                <div class="form-group">
+                                    <label for="toLocation">To Location (For Transport Service)</label>
+                                    <input type="text" id="toLocation" name="toLocation" placeholder="Enter delivery location">
+                                </div>
+                            </div>
+                            <div class="quote-form-row">
+                                <div class="form-group">
+                                    <label for="fromDate">From Date</label>
+                                    <input type="date" id="fromDate" name="fromDate" placeholder="Select start date">
+                                </div>
+                                <div class="form-group">
+                                    <label for="toDate">To Date</label>
+                                    <input type="date" id="toDate" name="toDate" placeholder="Select end date">
+                                </div>
+                            </div>
+                            <div class="form-group">
+                                <label for="requirement">Your Requirement *</label>
+                                <textarea id="requirement" name="requirement" rows="6" required placeholder="Describe your equipment rental requirements, project details, duration, and any specific needs..."></textarea>
+                            </div>
+                            <button type="submit" class="quote-submit-button">SUBMIT A REQUEST</button>
+                        </form>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-section footer-left">
+                    <h4>Quick Links</h4>
+                    <ul class="footer-quick-links">
+                        <li><a href="index.html">Home</a></li>
+                        <li><a href="about.html">About</a></li>
+                        <li><a href="equipment.html">Equipment</a></li>
+                        <li><a href="contact.html">Contact</a></li>
+                    </ul>
+                </div>
+                <div class="footer-section footer-right">
+                    <h4>Contact</h4>
+                    <p>Email: <a href="mailto:Felix@giraffeuae.com" class="footer-email">Felix@giraffeuae.com</a></p>
+                    <p>Phone: 🇦🇪 +971 54 708 2719</p>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>&copy; 2024 Giraffe Equipment Rental. All rights reserved.</p>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Floating WhatsApp Button -->
+    <a href="https://wa.me/971547082719" target="_blank" rel="noopener" class="whatsapp-float" aria-label="Contact us on WhatsApp">
+        <img src="assets/social.png" alt="WhatsApp">
+    </a>
+
+    <!-- EmailJS SDK -->
+    <script type="text/javascript" src="https://cdn.jsdelivr.net/npm/@emailjs/browser@4/dist/email.min.js"></script>
+    <script src="script.js?v=3.0"></script>
+    <script>
+        // Initialize EmailJS (Replace with your public key after setting up EmailJS account)
+        // emailjs.init("YOUR_PUBLIC_KEY");
+        
+        // Handle quote form submission
+        document.getElementById('quoteRequestForm').addEventListener('submit', function(e) {
+            e.preventDefault();
+            
+            const formData = {
+                firstName: document.getElementById('firstName').value.trim(),
+                lastName: document.getElementById('lastName').value.trim(),
+                email: document.getElementById('quoteEmail').value.trim(),
+                phone: document.getElementById('quotePhone').value.trim(),
+                companyName: document.getElementById('companyName').value.trim(),
+                website: document.getElementById('website').value.trim(),
+                equipmentType: document.getElementById('equipmentType').value,
+                fromLocation: document.getElementById('fromLocation').value.trim(),
+                toLocation: document.getElementById('toLocation').value.trim(),
+                fromDate: document.getElementById('fromDate').value,
+                toDate: document.getElementById('toDate').value,
+                requirement: document.getElementById('requirement').value.trim()
+            };
+
+            // Validate required fields
+            if (!formData.firstName || !formData.lastName || !formData.email || !formData.phone || !formData.equipmentType || !formData.requirement) {
+                alert('Please fill in all required fields (*)');
+                return;
+            }
+
+            // Validate email
+            const emailRegex = /^[^\s@]+@[^\s@]+\.[^\s@]+$/;
+            if (!emailRegex.test(formData.email)) {
+                alert('Please enter a valid email address');
+                return;
+            }
+
+            // Show loading state
+            const submitBtn = document.querySelector('.quote-submit-button');
+            const originalText = submitBtn.textContent;
+            submitBtn.textContent = 'Sending...';
+            submitBtn.disabled = true;
+
+            // Prepare formatted message for email body
+            let formattedMessage = `QUOTE REQUEST DETAILS\n\n`;
+            formattedMessage += `Name: ${formData.firstName} ${formData.lastName}\n`;
+            formattedMessage += `Email: ${formData.email}\n`;
+            formattedMessage += `Phone: ${formData.phone}\n`;
+            formattedMessage += `Equipment: ${formData.equipmentType}\n\n`;
+            
+            if (formData.companyName) {
+                formattedMessage += `Company: ${formData.companyName}\n`;
+            }
+            if (formData.website) {
+                formattedMessage += `Website: ${formData.website}\n`;
+            }
+            if (formData.fromLocation) {
+                formattedMessage += `From Location: ${formData.fromLocation}\n`;
+            }
+            if (formData.toLocation) {
+                formattedMessage += `To Location: ${formData.toLocation}\n`;
+            }
+            if (formData.fromDate) {
+                formattedMessage += `From Date: ${formData.fromDate}\n`;
+            }
+            if (formData.toDate) {
+                formattedMessage += `To Date: ${formData.toDate}\n`;
+            }
+            
+            formattedMessage += `\nRequirement:\n${formData.requirement}`;
+
+            // Add message field to form
+            let messageInput = document.querySelector('input[name="message"]');
+            if (!messageInput) {
+                messageInput = document.createElement('input');
+                messageInput.type = 'hidden';
+                messageInput.name = 'message';
+                this.appendChild(messageInput);
+            }
+            messageInput.value = formattedMessage;
+
+            // Update subject with user's name
+            const subjectInput = document.querySelector('input[name="subject"]');
+            if (subjectInput) {
+                subjectInput.value = 'New Quote Request from ' + formData.firstName + ' ' + formData.lastName;
+            }
+
+            // Submit form using fetch API
+            const formDataObj = new FormData(this);
+            
+            fetch(this.action, {
+                method: 'POST',
+                body: formDataObj,
+                headers: {
+                    'Accept': 'application/json'
+                }
+            })
+            .then(response => {
+                if (response.ok) {
+                    submitBtn.textContent = 'Sent Successfully!';
+                    submitBtn.style.background = 'linear-gradient(135deg, #4caf50, #45a049)';
+                    alert('Thank you! Your quote request has been sent successfully to murumalik@gmail.com. We will contact you soon.');
+                    this.reset();
+                    setTimeout(() => {
+                        submitBtn.textContent = originalText;
+                        submitBtn.disabled = false;
+                        submitBtn.style.background = '';
+                    }, 3000);
+                } else {
+                    return response.json().then(data => {
+                        throw new Error(data.error || 'Form submission failed');
+                    });
+                }
+            })
+            .catch(error => {
+                submitBtn.textContent = originalText;
+                submitBtn.disabled = false;
+                alert('Sorry, there was an error sending your request. Please try again or contact us directly at murumalik@gmail.com');
+                console.error('Form submission error:', error);
+            });
+        });
+    </script>
+</body>
+
+</html>
+
